@@ -1,3 +1,3 @@
 Welcome to the echo wiki!
 
-[Tutorial](step-by-step-tutorial)
+[Tutorial](wiki/step-by-step-tutorial)
