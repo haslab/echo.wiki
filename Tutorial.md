@@ -10,7 +10,7 @@ Once tracked, Echo automatically tests the consistency every time the resource i
 
 The markers show up in the **Problems** view, where the user can then choose to repair that model by right-clicking **Quick fix**. 
 
-![Problems view](https://github.com/haslab/echo/blob/gh-pages/images/problems.png)
+![Problems view](http://haslab.github.io/echo/images/problems.png)
 
 Echo provides two [alternative distances](metrics) to fixe the model: graph edit distance or an operation-based distance.
 
