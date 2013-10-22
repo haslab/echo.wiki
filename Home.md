@@ -3,7 +3,7 @@ Welcome to the echo wiki!
 Getting started with Echo:
 * An [overview](overview) of Echo's features
 * A tool demonstration [video]()
-* A step-by-step [tutorial](step-by-step-tutorial)
+* A step-by-step [tutorial](tutorial)
 * Repository of [examples](examples)
 
 Understanding echo:
