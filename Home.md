@@ -1,11 +1,11 @@
 Welcome to the echo wiki!
 
 Getting started with Echo:
-* An [overview](overview) of Echo's features
+* An [overview](wiki/overview) of Echo's features
 * A tool demonstration [video]()
-* A step-by-step [tutorial](tutorial)
-* Repository of [examples](examples)
+* A step-by-step [tutorial](wiki/tutorial)
+* Repository of [examples](wiki/examples)
 
 Understanding echo:
-* The underlying least-change [algorithm](fundaments)
-* Comparison of available [metrics](metrics)
+* The underlying least-change [algorithm](wiki/fundaments)
+* Comparison of available [metrics](wiki/metrics)
