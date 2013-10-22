@@ -14,6 +14,10 @@ The markers show up in the **Problems** view, where the user can then choose to 
 
 Echo provides two [alternative distances](metrics) to fixe the model: graph edit distance or an operation-based distance.
 
+Once a metric is selected, Echo starts searching for a solution following our [least-change algorithm](foundations). Once a minimal solution is found, it is presented to the user in the **Graph Viewer** view.
+
+The user is able to inspect the proposed solution depicted as a graph. If the user is not pleased with the proposed solution, he can ask for the next minimal solution by clicking **Next**. In case there are no more minimal solution, Echo increases the distance to the original model and proposes next-to-minimal solutions. Once the user finds a suitable solution, he may click **Select**, and the proposed solution is applied to the XMI model resource.
+
 ## Inter-model consistency management
 
 ## Mode generation
