@@ -1,4 +1,4 @@
-Welcome to the echo wiki!
+Welcome to the (still _under construction_) Echo wiki!
 
 Getting started with Echo:
 * An [overview](wiki/overview) of Echo's features
