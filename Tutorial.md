@@ -6,7 +6,7 @@ The following presents a step-by-step guide to the functionalities of Echo.
 
 Echo is deployed as an Eclipse plugin-in (although a CLI version is also available). The following image depicts the default **Echo perspective**, which can of course be customized by the user.
 
-<img src="images/workbench.png" alt="Echo perspective" width="700px"/>
+<img src="images/workbench.png" alt="Echo perspective" width="700px" align="middle"/>
 
 An essential component of the workbench is the **Graph Viewer** view, that allows the user to navigate through the solutions proposed by Echo. Echo's functionalities can be accessed by right-clicking over a supported resource, through the Echo toolbar or through the Project properties.
 
