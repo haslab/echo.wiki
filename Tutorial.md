@@ -30,4 +30,13 @@ The list of tracked models can be managed at any time by clicking **Manage track
 
 ## Inter-model consistency management
 
+Consistency constraints between models are specified by QVT-R transformations. Again, a new constraint can be inserted by right-clicking a QVT-R resource and selecting **Echo > Add new constraint**, through the Echo toolbar or at the project properties.
+
+A dialog opens up asking the user to select the two models to be related by the constraint. Models should be selected in the same order as the QVT-R transformation parameters.
+
+Once selected, Echo also checks if the two models are consistent every time either of them is updated (the models are automatically tracked, and thus also tested for conformity with their metamodels).
+
+If an inconsistency is found, both models are flagged as inconsistent. By inspecting the problems view, two markers are presented, one for each model. Thus, the user may choose which model should be fixed in order to restore consistency. As expected, the user is again able to choose the model distance used.
+
+
 ## Mode generation
