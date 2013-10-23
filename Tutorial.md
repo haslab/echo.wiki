@@ -35,6 +35,8 @@ The list of tracked models can be managed at any time by clicking **Manage track
 
 Consistency constraints between models are specified by QVT-R transformations. Again, a new constraint can be inserted by right-clicking a QVT-R resource and selecting **Echo > Add new constraint**, through the **Echo toolbar** or at the project properties.
 
+<img src="images/right_qvt.png" alt="New constraint" width="320px"/>
+
 A dialog opens up asking the user to select the two models to be related by the constraint. Models should be selected in the same order as the QVT-R transformation parameters.
 
 Once selected, *Echo* also checks if the two models are consistent every time either of them is updated (the models are automatically tracked, and thus also tested for conformity with their metamodels).
@@ -44,6 +46,8 @@ If an inconsistency is found, both models are flagged as inconsistent. By inspec
 ## Model generation
 
 A meta-model conformant XMI model resource can be generated from an Ecore resource. This can be performed by right-clicking on an Ecore resource **Echo > Generate model**, through the **Generate model** button at the **Echo toolbar** or through the project properties.
+
+<img src="images/right_metamodel.png" alt="Generate model" width="320px"/>
 
 In the model generation dialog, the user is able to specify the cardinality of each of the meta-model classes. The cardinality of classes that are not specified are minimized: an empty scope produces the minimal model (which is not necessarily the empty model, due to meta-model constraints).
 
