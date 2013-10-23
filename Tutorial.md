@@ -11,7 +11,7 @@ The following presents a step-by-step guide to the functionalities of *Echo*.
 Blue borders denote parts introduced by *Echo* (the **Graph Viewer** and the **Echo toolbar**), while red borders denote Eclipse parts over which *Echo* relies.
 The **Graph Viewer** view is an essential component of the workbench, as it allows the user to navigate through the solutions proposed by *Echo*. *Echo*'s functionalities can be accessed either by right-clicking on an appropriate resource (XMI, Ecore or QVT-R), through the **Echo toolbar** or through the **Echo** page of a project's properties.
 
-<img src="images/toolbar.png" alt="Echo toolbar" width="320px"/>
+<img src="images/toolbar.png" alt="Echo toolbar" width="250px"/>
 
 ## Model consistency management
 
