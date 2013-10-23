@@ -15,7 +15,7 @@ The **Graph Viewer** view is an essential component of the workbench, as it allo
 
 Model consistency management consists of the consistency checking and recovering of the consistency between models and their metamodels. A model can be tracked by *Echo* by right-clicking in a XMI resource, and selecting **Echo > Track model**.
 
-<img src="images/right_model.png" alt="Track model" width="320px"/>
+<img src="images/right_model.png" alt="Track model"  height="45px"/>
 
 Once tracked, *Echo* automatically tests the consistency every time the resource is updated. When an inconsistency is detected, *Echo* flags the model as inconsistent and creates error markers over it.
 
@@ -35,7 +35,7 @@ The list of tracked models can be managed at any time by clicking **Manage track
 
 Consistency constraints between models are specified by QVT-R transformations. Again, a new constraint can be inserted by right-clicking a QVT-R resource and selecting **Echo > Add new constraint**, through the **Echo toolbar** or at the project properties.
 
-<img src="images/right_qvt.png" alt="New constraint" width="320px"/>
+<img src="images/right_qvt.png" alt="New constraint"  height="45px"/>
 
 A dialog opens up asking the user to select the two models to be related by the constraint. Models should be selected in the same order as the QVT-R transformation parameters.
 
@@ -47,9 +47,8 @@ If an inconsistency is found, both models are flagged as inconsistent. By inspec
 
 A meta-model conformant XMI model resource can be generated from an Ecore resource. This can be performed by right-clicking on an Ecore resource **Echo > Generate model**, through the **Generate model** button at the **Echo toolbar** or through the project properties.
 
-<img src="images/right_metamodel.png" alt="Generate model" width="320px"/>
+<img src="images/right_metamodel.png" alt="Generate model" height="45px"/>
 
 In the model generation dialog, the user is able to specify the cardinality of each of the meta-model classes. The cardinality of classes that are not specified are minimized: an empty scope produces the minimal model (which is not necessarily the empty model, due to meta-model constraints).
 
 Produced solutions can be navigated in the same way as the solutions proposed for model repair, under the **Graph viewer**.
-
