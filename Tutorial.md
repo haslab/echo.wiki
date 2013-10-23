@@ -15,7 +15,7 @@ The **Graph Viewer** view is an essential component of the workbench, as it allo
 
 Model consistency management consists of the consistency checking and recovering of the consistency between models and their metamodels. A model can be tracked by *Echo* by right-clicking in a XMI resource, and selecting **Echo > Track model**.
 
-<img src="images/right_model.png" alt="Track model" width="100px"/>
+<img src="images/right_model.png" alt="Track model" width="320px"/>
 
 Once tracked, *Echo* automatically tests the consistency every time the resource is updated. When an inconsistency is detected, *Echo* flags the model as inconsistent and creates error markers over it.
 
