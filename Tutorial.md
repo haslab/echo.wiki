@@ -11,21 +11,19 @@ The following presents a step-by-step guide to the functionalities of *Echo*.
 Blue borders denote parts introduced by *Echo* (the **Graph Viewer** and the **Echo toolbar**), while red borders denote Eclipse parts over which *Echo* relies.
 The **Graph Viewer** view is an essential component of the workbench, as it allows the user to navigate through the solutions proposed by *Echo*. *Echo*'s functionalities can be accessed either by right-clicking on an appropriate resource (XMI, Ecore or QVT-R), through the **Echo toolbar** or through the **Echo** page of a project's properties.
 
+<img src="images/toolbar.png" alt="Echo toolbar" width="320px"/>
+
 ## Model consistency management
 
-Model consistency management consists of the consistency checking and recovering of the consistency between models and their metamodels. A model can be tracked by *Echo* by right-clicking in a XMI resource, and selecting **Echo > Track model**.
+Model consistency management consists of checking and recovering of the consistency between models and their metamodels. The simplest way to track a model in *Echo* is by right-clicking in a XMI resource, and selecting **Echo > Track model**.
 
 <img src="images/right_model.png" alt="Track model" width="320px"/>
 
-Once tracked, *Echo* automatically tests the consistency every time the resource is updated. When an inconsistency is detected, *Echo* flags the model as inconsistent and creates error markers over it.
-
-The markers show up in the **Problems** view, where the user can then choose to repair that model by right-clicking **Quick fix**. 
+Once tracked, *Echo* automatically tests the consistency every time the resource is changed. When an inconsistency is detected, *Echo* flags the model as inconsistent and creates error markers over it. The markers show up in the **Problems** view, where the user can then choose to repair that model by right-clicking **Quick fix**. 
 
 <img src="images/problems.png" alt="Problems view" width="700px"/>
 
-*Echo* provides two [alternative distances](metrics) to fixe the model: graph edit distance or an operation-based distance.
-
-Once a metric is selected, *Echo* starts searching for a solution following our [least-change algorithm](foundations). Once a minimal solution is found, it is presented to the user in the **Graph Viewer** view.
+*Echo* provides two [alternative distances](metrics) to fix the model: graph edit distance or an operation-based distance. After selecting the model distance metric, *Echo* starts searching for a solution following our [least-change algorithm](foundations). Once a minimal solution is found, it is presented to the user in the **Graph Viewer** view.
 
 The user is able to inspect the proposed solution depicted as a graph. If the user is not pleased with the proposed solution, he can ask for the next minimal solution by clicking **Next**. In case there are no more minimal solution, *Echo* increases the distance to the original model and proposes next-to-minimal solutions. Once the user finds a suitable solution, he may click **Select**, and the proposed solution is applied to the XMI model resource.
 
@@ -45,11 +43,11 @@ If an inconsistency is found, both models are flagged as inconsistent. By inspec
 
 ## Model generation
 
-A meta-model conformant XMI model resource can be generated from an Ecore resource. This can be performed by right-clicking on an Ecore resource **Echo > Generate model**, through the **Generate model** button at the **Echo toolbar** or through the project properties.
+A metamodel conformant XMI model resource can be generated from an Ecore resource. This can be performed by right-clicking on an Ecore resource **Echo > Generate model**, through the **Generate model** button at the **Echo toolbar** or through the project properties.
 
 <img src="images/right_metamodel.png" alt="Generate model" width="320px"/>
 
-In the model generation dialog, the user is able to specify the cardinality of each of the meta-model classes. The cardinality of classes that are not specified are minimized: an empty scope produces the minimal model (which is not necessarily the empty model, due to meta-model constraints).
+In the model generation dialog, the user is able to specify the cardinality of each of the metamodel classes. The cardinality of classes that are not specified are minimized: an empty scope produces the minimal model (which is not necessarily the empty model, due to metamodel constraints).
 
 Produced solutions can be navigated in the same way as the solutions proposed for model repair, under the **Graph viewer**.
 
