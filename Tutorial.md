@@ -19,11 +19,11 @@ The **Graph Viewer** view is an essential component of the workbench, as it allo
 
 Every time a solution is presented, i.e., a repaired model, the user can navigate to the original model in order to inspect the differences through the **<<** and **>>** buttons. If dealing with inter-model consistency repairs, he can navigate through both original models.
 
-Navigating through different solutions is done through the <img src="images/next.gif" alt="Next"/>**Next** button, while selecting a solution (which actually applies the repair to the model resource) is done through the **Select** button.
+Navigating through different solutions is done through the <img src="images/next.gif" alt="Next"/>**Next** button, while selecting a solution (which actually applies the repair to the model resource) is done through the <img src="images/select.gif" alt="Select"/>**Select** button.
 
 ## Model consistency management
 
-Model consistency management consists of checking and recovering of the consistency between models and their metamodels. The simplest way to track a model in *Echo* is by right-clicking in a XMI resource, and selecting **Echo > Track model**.
+Model consistency management consists of checking and recovering of the consistency between models and their metamodels. The simplest way to track a model in *Echo* is by right-clicking in a XMI resource, and selecting **Echo > <img src="images/model_add.png" alt="Track model"/> Track model**.
 
 <img src="images/right_model.png" alt="Track model"  height="45px"/>
 
