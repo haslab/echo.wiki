@@ -39,7 +39,7 @@ The list of tracked models can be managed at any time by clicking **<img src="im
 
 ## Inter-model consistency management
 
-Consistency constraints between models are specified by QVT-R transformations. Again, a new constraint can be inserted by right-clicking a QVT-R resource and selecting **Echo > <img src="images/constraint_add.png" alt="New constraint"/> Add new constraint**.
+Consistency constraints between models are specified by QVT-R transformations. Again, a new constraint can be inserted by right-clicking a QVT-R resource and selecting **Echo > <img src="images/constraint_add.gif" alt="New constraint"/> Add new constraint**.
 
 <img src="images/right_qvt.png" alt="New constraint"  height="45px"/>
 
@@ -49,7 +49,7 @@ Once a constraint is created, every time one of the models is updated, *Echo* wi
 
 If an inconsistency is found, both models are flagged as inconsistent. By inspecting the **Problems** view, two markers are presented, one for each model. Thus, the user may choose which model should be fixed in order to restore consistency. As expected, the user is again able to choose the model distance used, and the minimal solutions are presented in the **Graph Viewer**.
 
-The constraints being tracked by *Echo* in a project can be managed by clicking **<img src="images/constraint_manage.png" alt="Manage constraints"/> Manage constraints** at the *Echo* toolbar, or at the **Project Properties** under **Echo > Manage constraints**.
+The constraints being tracked by *Echo* in a project can be managed by clicking **<img src="images/constraint_manage.gif" alt="Manage constraints"/> Manage constraints** at the *Echo* toolbar, or at the **Project Properties** under **Echo > Manage constraints**.
 
 ## Model generation
 
