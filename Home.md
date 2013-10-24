@@ -5,7 +5,9 @@ Getting started with Echo:
 * A tool demonstration [video]()
 * A step-by-step [tutorial](wiki/tutorial)
 * Repository of [examples](wiki/examples)
+* An [installation](wiki/install) guide
 
 Understanding echo:
 * The underlying least-change [algorithm](wiki/fundaments)
 * Comparison of available [metrics](wiki/metrics)
+* Scientific [publications](wiki/publications)
