@@ -9,9 +9,17 @@ The following presents a step-by-step guide to the functionalities of *Echo*.
 <img src="images/workbench.png" alt="Echo perspective" width="700px"/>
 
 Blue borders denote parts introduced by *Echo* (the **Graph Viewer** and the **Echo toolbar**), while red borders denote Eclipse parts over which *Echo* relies.
-The **Graph Viewer** view is an essential component of the workbench, as it allows the user to navigate through the solutions proposed by *Echo*. *Echo*'s functionalities can be accessed either by right-clicking on an appropriate resource (XMI, Ecore or QVT-R), through the **Echo toolbar** or through the **Echo** page of a project's properties.
+*Echo*'s functionalities can be accessed either by right-clicking on an appropriate resource (XMI, Ecore or QVT-R), through the **Echo toolbar** or through the **Echo** page of a project's properties.
 
 <img src="images/toolbar.png" alt="Echo toolbar" width="250px"/>
+
+### Graph Viewer
+
+The **Graph Viewer** view is an essential component of the workbench, as it allows the user to navigate through the solutions proposed by *Echo*. It is basically comprises the *Alloy* graph viewer, with themes inferred by *Echo* that better suit its functionalities. *Echo* retrieves information from the metamodel in order to generate this team, in order to present models that resemble the metamodel structure as much as possible.
+
+Every time a solution is presented, i.e., a repaired model, the user can navigate to the original model in order to inspect the differences through the **<<** and **>>** buttons. If dealing with inter-model consistency repairs, he can navigate through both original models.
+
+Navigating through different solutions is done through the <img src="images/next.gif" alt="Next"/>**Next** button, while selecting a solution (which actually applies the repair to the model resource) is done through the **Select** button.
 
 ## Model consistency management
 
