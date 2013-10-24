@@ -11,4 +11,4 @@ Understanding echo:
 * The underlying least-change [algorithm](wiki/fundaments)
 * Comparison of available [metrics](wiki/metrics)
 * Scientific [publications](wiki/publications)
-* Version [history](history)
+* Version [history](wiki/history)
