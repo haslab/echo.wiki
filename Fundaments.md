@@ -5,5 +5,3 @@
 ## Bidirectional transformations
 
 ## Least-change principle
-
-## Publications
