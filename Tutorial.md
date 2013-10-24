@@ -45,9 +45,9 @@ Consistency constraints between models are specified by QVT-R transformations. A
 
 A dialog opens up asking the user to select the two models to be related by the constraint. Models should be selected in the same order as the QVT-R transformation parameters.
 
-Once a constraint is created, every time one of the models is updated, *Echo* will also check if it is still consistent with the other (when adding a constraint over two models, they are automatically tracked, and thus also tested for conformity with their metamodels).
+Once a constraint is created, every time one of the models is updated, *Echo* will also check if it is still consistent with the other. If an inconsistency is found, both models are flagged as inconsistent. By inspecting the **Problems** view, two markers are presented, one for each model. Thus, the user may choose which model should be fixed in order to restore consistency. As expected, the user is again able to choose the model distance used, and the minimal solutions are presented in the **Graph Viewer**.
 
-If an inconsistency is found, both models are flagged as inconsistent. By inspecting the **Problems** view, two markers are presented, one for each model. Thus, the user may choose which model should be fixed in order to restore consistency. As expected, the user is again able to choose the model distance used, and the minimal solutions are presented in the **Graph Viewer**.
+Models repair for inter-model consistencies are also guaranteed to conform to their meta-models. Thus, when adding a constraint over two models, they are also automatically tracked for intra-model consistency. If a model has intra-model inconsistencies, an inter-model constraint over it cannot be repaired by updating the opposite model. This is because no update on the latter  will recover consistency on the former.
 
 The constraints being tracked by *Echo* in a project can be managed by clicking **<img src="images/constraint_manage.gif" alt="Manage constraints"/> Manage constraints** at the *Echo* toolbar, or at the **Project Properties** under **Echo > Manage constraints**.
 
@@ -60,3 +60,5 @@ A metamodel conformant XMI model resource can be generated from an Ecore resourc
 In the model generation dialog, the user is able to specify the cardinality of each of the metamodel classes. The cardinality of classes that are not specified are minimized: an empty scope produces the minimal model (which is not necessarily the empty model, due to metamodel constraints).
 
 As expected, produced solutions can be navigated in the same way as the solutions proposed for model repair, under the **Graph viewer**. Once the user selects the desired solution, a new XMI model resources is created that corresponds to it. The model will be automatically tracked by *Echo*.
+
+If the user wants to constraint the structure of the generated models, he can specify additional constraints in the metamodel. For this purpose, annotations titled *Echo/Gen* are only interpreted by the model generator.
