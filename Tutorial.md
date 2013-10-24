@@ -25,7 +25,7 @@ Navigating through different solutions is done through the <img src="images/next
 
 Model consistency management consists of checking and recovering of the consistency between models and their metamodels. The simplest way to track a model in *Echo* is by right-clicking in a XMI resource, and selecting **Echo > <img src="images/model_add.png" alt="Track model"/> Track model**.
 
-<img src="images/right_model.png" alt="Track model"  height="45px"/>
+<img src="images/right_model.png" alt="Track model" height="45px"/>
 
 Once tracked, *Echo* automatically tests the consistency every time the resource is changed. When an inconsistency is detected, *Echo* flags the model as inconsistent and creates error markers over it. The markers show up in the **Problems** view, where the user can then choose to repair that model by right-clicking **Quick fix**. 
 
@@ -33,28 +33,30 @@ Once tracked, *Echo* automatically tests the consistency every time the resource
 
 *Echo* provides two [alternative distances](metrics) to fix the model: graph edit distance or an operation-based distance. After selecting the model distance metric, *Echo* starts searching for a solution following our [least-change algorithm](foundations). Once a minimal solution is found, it is presented to the user in the **Graph Viewer** view.
 
-The user is able to inspect the proposed solution depicted as a graph. If the user is not pleased with the proposed solution, he can ask for the next minimal solution by clicking **Next**. In case there are no more minimal solution, *Echo* increases the distance to the original model and proposes next-to-minimal solutions. Once the user finds a suitable solution, he may click **Select**, and the proposed solution is applied to the XMI model resource.
+The user is able to inspect the proposed solution depicted as a graph. If the user is not pleased with the proposed solution, he can ask for the next minimal solution by clicking **<img src="images/next.gif" alt="Next"/> Next**. In case there are no more minimal solution, *Echo* increases the distance to the original model and proposes next-to-minimal solutions. Once the user finds a suitable solution, he may click **<img src="images/Select.gif" alt="Select"/> Select**, and the proposed solution is applied to the XMI model resource.
 
-The list of tracked models can be managed at any time by clicking **Manage tracked models** at the *Echo* toolbar, or at the **Project Properties** under **Echo > Tracked models**.
+The list of tracked models can be managed at any time by clicking **<img src="images/model_manage.png" alt="Manage models"/> Manage tracked models** at the *Echo* toolbar, or at the **Project Properties** under **Echo > Tracked models**.
 
 ## Inter-model consistency management
 
-Consistency constraints between models are specified by QVT-R transformations. Again, a new constraint can be inserted by right-clicking a QVT-R resource and selecting **Echo > Add new constraint**, through the **Echo toolbar** or at the project properties.
+Consistency constraints between models are specified by QVT-R transformations. Again, a new constraint can be inserted by right-clicking a QVT-R resource and selecting **Echo > <img src="images/constraint_add.png" alt="New constraint"/> Add new constraint**.
 
 <img src="images/right_qvt.png" alt="New constraint"  height="45px"/>
 
 A dialog opens up asking the user to select the two models to be related by the constraint. Models should be selected in the same order as the QVT-R transformation parameters.
 
-Once selected, *Echo* also checks if the two models are consistent every time either of them is updated (the models are automatically tracked, and thus also tested for conformity with their metamodels).
+Once a constraint is created, every time one of the models is updated, *Echo* will also check if it is still consistent with the other (when adding a constraint over two models, they are automatically tracked, and thus also tested for conformity with their metamodels).
 
-If an inconsistency is found, both models are flagged as inconsistent. By inspecting the problems view, two markers are presented, one for each model. Thus, the user may choose which model should be fixed in order to restore consistency. As expected, the user is again able to choose the model distance used.
+If an inconsistency is found, both models are flagged as inconsistent. By inspecting the **Problems** view, two markers are presented, one for each model. Thus, the user may choose which model should be fixed in order to restore consistency. As expected, the user is again able to choose the model distance used, and the minimal solutions are presented in the **Graph Viewer**.
+
+The constraints being tracked by *Echo* in a project can be managed by clicking **<img src="images/constraint_manage.png" alt="Manage constraints"/> Manage constraints** at the *Echo* toolbar, or at the **Project Properties** under **Echo > Manage constraints**.
 
 ## Model generation
 
-A metamodel conformant XMI model resource can be generated from an Ecore resource. This can be performed by right-clicking on an Ecore resource **Echo > Generate model**, through the **Generate model** button at the **Echo toolbar** or through the project properties.
+A metamodel conformant XMI model resource can be generated from an Ecore resource. This can be performed by right-clicking on an Ecore resource **Echo > <img src="images/model_gen.gif" alt="Generate model"/> Generate model**.
 
 <img src="images/right_metamodel.png" alt="Generate model" height="45px"/>
 
 In the model generation dialog, the user is able to specify the cardinality of each of the metamodel classes. The cardinality of classes that are not specified are minimized: an empty scope produces the minimal model (which is not necessarily the empty model, due to metamodel constraints).
 
-Produced solutions can be navigated in the same way as the solutions proposed for model repair, under the **Graph viewer**.
+As expected, produced solutions can be navigated in the same way as the solutions proposed for model repair, under the **Graph viewer**. Once the user selects the desired solution, a new XMI model resources is created that corresponds to it. The model will be automatically tracked by *Echo*.
