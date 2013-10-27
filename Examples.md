@@ -1,6 +1,6 @@
 # Repository of examples
 
-## Object-relational mapping
+## Object/relational mapping
 
 The *object-relational mapping* is a classical example on bidirectional transformations, that maps class diagrams to relational database schemes.
 
