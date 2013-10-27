@@ -16,7 +16,7 @@ This example relates hierarchical state machines with non-hierarchical state mac
 
 ## Multiplicity taxonomy
 
-This is a series of toy transformations designed to test the expressibility of Echo.
+This is a series of toy transformations designed to test the expressibility of Echo, inspired by the taxonomy for binary relations from the *Data Transformation by Calculation* tutorial by J. N. Oliveira.
 
 <table><tr><td><ul>
 <li>set-to-set (relation)</li>
