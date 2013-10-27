@@ -49,6 +49,8 @@ Once a constraint is created, every time one of the models is updated, *Echo* wi
 
 Models repair for inter-model consistencies are also guaranteed to conform to their meta-models. Thus, when adding a constraint over two models, they are also automatically tracked for intra-model consistency. If a model has intra-model inconsistencies, an inter-model constraint over it cannot be repaired by updating the opposite model. This is because no update on the latter  will recover consistency on the former.
 
+*Echo* is able to handle multiple constraints over the same model, or the same constraint over different models.
+
 The constraints being tracked by *Echo* in a project can be managed by clicking **<img src="images/constraint_manage.gif" alt="Manage constraints"/> Manage constraints** at the *Echo* toolbar, or at the **Project Properties** under **Echo > Manage constraints**.
 
 ## Model generation
