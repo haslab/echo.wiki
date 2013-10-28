@@ -31,8 +31,13 @@ Once tracked, *Echo* automatically tests the consistency every time the resource
 
 <img src="images/problems.png" alt="Problems view" width="700px"/>
 
-*Echo* provides two [alternative distances](metrics) to fix the model: graph edit distance or an operation-based distance. After selecting the model distance metric, *Echo* starts searching for a solution following our [least-change algorithm](foundations). Once a minimal solution is found, it is presented to the user in the **Graph Viewer** view.
+*Echo* provides two [alternative distances](metrics) to fix the model: graph edit distance or an operation-based distance. After selecting the model distance metric, *Echo* starts searching for a solution following our [least-change algorithm](foundations). 
 
+Everything in *Echo* is performed in an online setting, integrating seamlessly in the development process. Check and repair tasking are run in the background, and can be inspected (and cancelled) in the **Progress** view.
+
+<img src="images/progress.png" alt="Problems view" width="700px"/>
+
+Once a minimal solution is found, it is presented to the user in the **Graph Viewer** view.
 The user is able to inspect the proposed solution depicted as a graph. If the user is not pleased with the proposed solution, he can ask for the next minimal solution by clicking **<img src="images/next.gif" alt="Next"/> Next**. In case there are no more minimal solution, *Echo* increases the distance to the original model and proposes next-to-minimal solutions. Once the user finds a suitable solution, he may click **<img src="images/Select.gif" alt="Select"/> Select**, and the proposed solution is applied to the XMI model resource.
 
 The list of tracked models can be managed at any time by clicking **<img src="images/model_manage.png" alt="Manage models"/> Manage tracked models** at the *Echo* toolbar, or at the **Project Properties** under **Echo > Tracked models**.
