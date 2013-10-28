@@ -23,6 +23,9 @@ Navigating through different solutions is done through the <img src="images/next
 
 ## Model consistency management
 
+[show additional constraint]
+[show operations]
+
 Model consistency management consists of checking and recovering of the consistency between models and their metamodels. The simplest way to track a model in *Echo* is by right-clicking in a XMI resource, and selecting **Echo > <img src="images/model_add.png" alt="Track model"/> Track model**.
 
 <img src="images/right_model.png" alt="Track model" height="45px"/>

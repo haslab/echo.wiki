@@ -1,4 +1,4 @@
-The (still _under construction_) *Echo* wiki, is the main information source regarding the deployment of the *Echo* plugin.
+The (still _under construction_) *Echo* wiki, is the main source of information regarding the deployment of the *Echo* plugin.
 
 Getting started with Echo:
 * An [overview](wiki/overview) of *Echo*'s features and concepts;
