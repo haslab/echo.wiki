@@ -9,7 +9,7 @@ The constraints supported by *Echo* are of two kinds:
 * **inter-model constraints**, defined by relation between coexisting models, which give rise to bidirectional transformations.
 
 For both kinds of constraints, *Echo* is able to both *check* and *repair* models, in which case model resources are effectively repaired (as opposed to just proposing abstract repair plans). While the repairs are always minimal, the user is able to determine how the distance between the models is calculated. *Echo* provides two different metrics:
-* **graph-edit distance**, which is automatically inferred from the metamodel;
+* **graph edit distance**, which is automatically inferred from the metamodel;
 * **operation-based distance**, that is parametrizable by the user though the definition of the valid update steps as operations.
 
 At the core of the repair procedure is the Alloy relational *model finder*.
@@ -19,7 +19,7 @@ All efforts have been made to integrate *Echo* seamlessly in the MDE development
 
 ## Supported formats
 
-* Metamodels are specified in *Ecore* (an extended version of EMOF, OMG's meta-metamodel), as specified by the EMF. 
+* Metamodels are specified in *Ecore* (a version of MOF, OMG's meta-metamodel), as specified by the EMF. 
 
 * Additional constraints in the metamodel can be defined by embedding [OCL](http://www.omg.org/spec/OCL/) (OMG's constraint language) formulas in annotations. This is the same mechanism prescribed by EMF's [OCLinEcore](http://wiki.eclipse.org/OCL/OCLinEcore).
 

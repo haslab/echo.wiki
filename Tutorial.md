@@ -4,7 +4,7 @@ The following presents a step-by-step guide to the functionalities of *Echo*.
 
 ## *Echo* environment
 
-*Echo* is deployed as an Eclipse plugin-in (although a CLI version is also available). The following image depicts the default **Echo perspective**, which can of course be customized by the user.
+*Echo* is deployed as an Eclipse plugin (although a CLI version is also available). The following image depicts the default **Echo perspective**, which can of course be customized by the user.
 
 <img src="images/workbench.png" alt="Echo perspective" width="700px"/>
 
@@ -15,7 +15,7 @@ Blue borders denote parts introduced by *Echo* (the **Graph Viewer** and the **E
 
 ### Graph Viewer
 
-The **Graph Viewer** view is an essential component of the workbench, as it allows the user to navigate through the solutions proposed by *Echo*. It is basically comprises the *Alloy* graph viewer, with themes inferred by *Echo* that better suit its functionalities. *Echo* retrieves information from the metamodel in order to generate this team, in order to present models that resemble the metamodel structure as much as possible.
+The **Graph Viewer** view is an essential component of the workbench, as it allows the user to navigate through the solutions proposed by *Echo*. It basically comprises the *Alloy* graph viewer, with themes inferred by *Echo* that better suit its functionalities. *Echo* retrieves information from the metamodel in order to generate this theme, in order to present models that resemble the metamodel structure as much as possible. [talk about customization of move to a new page]
 
 Every time a solution is presented, i.e., a repaired model, the user can navigate to the original model in order to inspect the differences through the **<<** and **>>** buttons. If dealing with inter-model consistency repairs, he can navigate through both original models.
 
@@ -26,7 +26,7 @@ Navigating through different solutions is done through the <img src="images/next
 [show additional constraint]
 [show operations]
 
-Model consistency management consists of checking and recovering of the consistency between models and their metamodels. The simplest way to track a model in *Echo* is by right-clicking in a XMI resource, and selecting **Echo > <img src="images/model_add.png" alt="Track model"/> Track model**.
+Model consistency management consists of checking and recovering the consistency between models and their metamodels. The simplest way to track a model in *Echo* is by right-clicking on a XMI resource, and selecting **Echo > <img src="images/model_add.png" alt="Track model"/> Track model**.
 
 <img src="images/right_model.png" alt="Track model" height="45px"/>
 
@@ -36,7 +36,7 @@ Once tracked, *Echo* automatically tests the consistency every time the resource
 
 *Echo* provides two [alternative distances](metrics) to fix the model: graph edit distance or an operation-based distance. After selecting the model distance metric, *Echo* starts searching for a solution following our [least-change algorithm](foundations). 
 
-Everything in *Echo* is performed in an online setting, integrating seamlessly in the development process. Check and repair tasking are run in the background, and can be inspected (and cancelled) in the **Progress** view.
+Everything in *Echo* is performed in an online setting, integrating seamlessly in the development process. Check and repair tasks are run in the background, and can be inspected (and cancelled) in the **Progress** view.
 
 <img src="images/progress.png" alt="Problems view" width="700px"/>
 
