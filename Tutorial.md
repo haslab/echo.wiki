@@ -47,7 +47,7 @@ The list of tracked models can be managed at any time by clicking **<img src="im
 
 ## Inter-model consistency management
 
-Consistency constraints between models are specified by QVT-R transformations. Again, a new constraint can be inserted by right-clicking a QVT-R resource and selecting **Echo > <img src="images/constraint_add.gif" alt="New constraint"/> Add new constraint**.
+Consistency constraints between models are specified by QVT-R transformations. Again, a new constraint can be inserted by right-clicking a QVT-R resource and selecting **Echo > <img src="images/constraint_add.gif" alt="New constraint"/> New inter-model constraint...**.
 
 <img src="images/right_qvt.png" alt="New constraint"  height="45px"/>
 
@@ -55,7 +55,7 @@ A dialog opens up asking the user to select the two models to be related by the 
 
 Once a constraint is created, every time one of the models is updated, *Echo* will also check if it is still consistent with the other. If an inconsistency is found, both models are flagged as inconsistent. By inspecting the **Problems** view, two markers are presented, one for each model. Thus, the user may choose which model should be fixed in order to restore consistency. As expected, the user is again able to choose the model distance used, and the minimal solutions are presented in the **Graph Viewer**.
 
-Models repair for inter-model consistencies are also guaranteed to conform to their meta-models. Thus, when adding a constraint over two models, they are also automatically tracked for intra-model consistency. If a model has intra-model inconsistencies, an inter-model constraint over it cannot be repaired by updating the opposite model. This is because no update on the latter  will recover consistency on the former.
+Model repair for inter-model consistencies are also guaranteed to conform to their meta-models. Thus, when adding a constraint over two models, they are also automatically tracked for intra-model consistency. If a model has intra-model inconsistencies, an inter-model constraint over it cannot be repaired by updating the opposite model. This is because no update on the latter  will recover consistency on the former.
 
 *Echo* is able to handle multiple constraints over the same model, or the same constraint over different models.
 

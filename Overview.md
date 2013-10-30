@@ -25,7 +25,7 @@ All efforts have been made to integrate *Echo* seamlessly in the MDE development
 
 * Operations (used for the operation-based distance), are also defined by OCL annotations over the operations' specifications.
 
-* Inter-model constraints are specified by [*QVT Relations* (QVT-R)](www.omg.org/spec/QVT/) transformations, the language prescribed by OMG to specify model transformations. Well-founded recursion is supported and relations may contain arbitrary OCL constraints both in **where** and **when** clauses, as well as in the **domain patterns**.
+* Inter-model constraints are specified by [*QVT Relations* (QVT-R)](www.omg.org/spec/QVT/) transformations, the language prescribed by OMG to specify model transformations. Well-founded recursion is supported and relations may contain arbitrary OCL constraints both in **where** and **when** clauses, as well as in the **domain patterns**. (see a brief description of the [supported QVT-R](qvt-r))
 
 * Models are specified as XMI resources, that must conform to an Ecore metamodel.
 
