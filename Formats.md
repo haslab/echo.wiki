@@ -4,7 +4,7 @@
 
 Additional constraints in the metamodel can be defined by embedding [OCL](http://www.omg.org/spec/OCL/) (OMG's constraint language) formulas in annotations. This is the same mechanism prescribed by EMF's [OCLinEcore](http://wiki.eclipse.org/OCL/OCLinEcore). In order to be processed as such, the source of the annotation must be set to `http://www.eclipse.org/emf/2002/Ecore/OCL`. For instance, the following example from the object/relational mapping states that the class hierarchy must be acyclic:
 
-Annotations are also used to control the shape of newly generated models. In these case, the constraints are set with the source `Echo/Gen`, denoting that they will only be processed by model generation procedures. The following example...
+Annotations are also used to control the shape of newly generated models. In these case, the constraints are set with the source `Echo/Gen`, denoting that they will only be processed by model generation procedures. The following example... 
 
 ## OCL constraints
 
