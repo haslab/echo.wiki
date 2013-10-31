@@ -1,4 +1,16 @@
-# QVT Relations
+# Supported languages
+
+## Ecore metamodels
+
+Additional constraints in the metamodel can be defined by embedding [OCL](http://www.omg.org/spec/OCL/) (OMG's constraint language) formulas in annotations. This is the same mechanism prescribed by EMF's [OCLinEcore](http://wiki.eclipse.org/OCL/OCLinEcore). In order to be processed as such, the source of the annotation must be set to `http://www.eclipse.org/emf/2002/Ecore/OCL`. For instance, the following example from the object/relational mapping states that the class hierarchy must be acyclic:
+
+Annotations are also used to control the shape of newly generated models. In these case, the constraints are set with the source `Echo/Gen`, denoting that they will only be processed by model generation procedures. The following example...
+
+## OCL constraints
+
+The complete subset of the OCL language supported can be consulted in this [paper](Publications#translating-between-alloy-specifications-and-uml-class-diagrams-annotated-with-ocl). It includes the *transitive closure* operator, recently introduced by the OCL standard.
+
+## QVT Relations
 
 *Echo* supports most constructs specified by the [QVT standard](www.omg.org/spec/QVT/1.1/). QVT-R transformations relate a set of models (although currently only binary transformations are supporter). Their main components are **relations**, which relate elements from the models through **domain patterns**. For instance, consider the following relations from the [expand/collapse example](Examples#expandcollapse-state-diagrams):
 ```
