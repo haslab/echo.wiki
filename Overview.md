@@ -38,25 +38,25 @@ For a more comprehensive presentation of the supported languages, visit this [pa
 
 <dl>
   <dt>Model visualization</dt>
-  <dd>*Echo* has the ability to represent models as graphs by reusing the Alloy graph visualizer. The same visualizer is also used to present the user the calculated repaired models. For better readability, a theme is automatically inferred from the metamodel, although an user-defined theme can also be provided if desired.</dd>
+  <dd><em>Echo</em> has the ability to represent models as graphs by reusing the Alloy graph visualizer. The same visualizer is also used to present the user the calculated repaired models. For better readability, a theme is automatically inferred from the metamodel, although an user-defined theme can also be provided if desired.</dd>
 
   <dt>Model generation</dt>
-  <dd>Given a metamodel and user-specified size, *Echo* can generate a new model conformant with the metamodel. Additional constraints can also be specified to generate instances with a parametrized shape.</dd>
+  <dd>Given a metamodel and user-specified size, <em>Echo</em> can generate a new model conformant with the metamodel. Additional constraints can also be specified to generate instances with a parametrized shape.</dd>
 
   <dt>Consistency check</dt>
-  <dd>Given a model, *Echo* can check if it conforms to the respective metamodel and the embedded constraints. This is performed in an online setting, in the sense that tests are performed every time the model is modified (or its metamodel, which changes the constraints).</dd>
+  <dd>Given a model, <em>Echo</em> can check if it conforms to the respective metamodel and the embedded constraints. This is performed in an online setting, in the sense that tests are performed every time the model is modified (or its metamodel, which changes the constraints).</dd>
 
   <dt>Model repair</dt>
-  <dd>Given a model that does not conform to its metamodel, *Echo* can find a minimal repair that produces a consistent model. All valid solutions are presented to the user, which are guaranteed to be correct and minimal.</dd>
+  <dd>Given a model that does not conform to its metamodel, <em>Echo</em> can find a minimal repair that produces a consistent model. All valid solutions are presented to the user, which are guaranteed to be correct and minimal.</dd>
 
   <dt>Inter-model consistency check</dt>
-  <dd>Given a QVT-R transformation and two models that are supposed to be consistent via it, *Echo* can check if such is the case. The checking semantics follows exactly the one specified in the QVT standard.</dd>
+  <dd>Given a QVT-R transformation and two models that are supposed to be consistent via it, <em>Echo</em> can check if such is the case. The checking semantics follows exactly the one specified in the QVT standard.</dd>
 
   <dt>Inter-model consistency repair</dt>
-  <dd>QVT-R specifications are interpreted as bidirectional transformations, thus, given inconsistent models, *Echo* is able to repair either one to recover consistency.</dd>
+  <dd>QVT-R specifications are interpreted as bidirectional transformations, thus, given inconsistent models, <em>Echo</em> is able to repair either one to recover consistency.</dd>
 
   <dt>Inter-model generation</dt>
-  <dd>Given a QVT-R transformation and an existing model, *Echo* can generate the minimal model consistent with existing model by the QVT-R transformation.</dd>
+  <dd>Given a QVT-R transformation and an existing model, <em>Echo</em> can generate the minimal model consistent with existing model by the QVT-R transformation.</dd>
 </dl>
 
 For more information about how these features are implemented please consult the [fundaments](fundaments) of *Echo* or the scientific [publications](publications). To start using *Echo*, please watch this [video](https://vimeo.com/67716977) or follow this [tutorial](tutorial).
