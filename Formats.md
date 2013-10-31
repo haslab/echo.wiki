@@ -2,9 +2,15 @@
 
 ## Ecore metamodels
 
-Additional constraints in the metamodel can be defined by embedding [OCL](http://www.omg.org/spec/OCL/) (OMG's constraint language) formulas in annotations. This is the same mechanism prescribed by EMF's [OCLinEcore](http://wiki.eclipse.org/OCL/OCLinEcore). In order to be processed as such, the source of the annotation must be set to `http://www.eclipse.org/emf/2002/Ecore/OCL`. For instance, the following example from the object/relational mapping states that the class hierarchy must be acyclic:
+Additional constraints in the metamodel can be defined by embedding [OCL](http://www.omg.org/spec/OCL/) (OMG's constraint language) formulas in annotations. This is the same mechanism prescribed by EMF's [OCLinEcore](http://wiki.eclipse.org/OCL/OCLinEcore). In order to be processed as such, the source of the annotation must be set to `http://www.eclipse.org/emf/2002/Ecore/OCL`. For instance, the following example from the object/relational mapping states that the class hierarchy must be acyclic and that names are unique:
 
-Annotations are also used to control the shape of newly generated models. In these case, the constraints are set with the source `Echo/Gen`, denoting that they will only be processed by model generation procedures. The following example... 
+<img src="images/ocl.png" alt="OCL constraints" width="700px"/>
+
+Annotations are also used to control the shape of newly generated models. In this case, the constraints are set with the source `Echo/Gen`, denoting that they will only be processed by model generation procedures. For instance, in the previous figure, the generation constraint is that the created attributes must have the same name as the owning class.
+
+The definition of operations, required to use an operation-based distance follows the same procedure. The following example presents the definition in OCL formulas of the `setName` operation of a class.
+<img src="images/operations.png" alt="OCL constraints" width="700px"/>
+The apparent verbosity of the definition is due to the frame conditions of the operation (the unchanged parts), which must also be specified.
 
 ## OCL constraints
 
