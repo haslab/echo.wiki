@@ -29,12 +29,12 @@ This is a series of toy transformations designed to test the expressibility of E
 <li>lone-to-one (injection) </li>
 <li>some-to-set (surjective)</li>
 <li>some-to-lone (abstraction)</li>
-<li><a href="https://github.com/haslab/echo/tree/master/examples/pt.uminho.haslab.echo.examples/transformations/qvt/some2some">some2some</a> (surjective and entire)</li>
-<li><a href="https://github.com/haslab/echo/tree/master/examples/pt.uminho.haslab.echo.examples/transformations/qvt/some2one">some2one</a> (surjection)</li>
+<li><a href="https://github.com/haslab/echo/tree/master/examples/pt.uminho.haslab.echo.examples/transformations/qvt/multiplicities/some2some">some2some</a> (surjective and entire)</li>
+<li><a href="https://github.com/haslab/echo/tree/master/examples/pt.uminho.haslab.echo.examples/transformations/qvt/multiplicities/some2one">some2one</a> (surjection)</li>
 <li>one-to-set (injective and surjective)</li>
 <li>one-to-lone (injective abstraction)</li>
-<li><a href="https://github.com/haslab/echo/tree/master/examples/pt.uminho.haslab.echo.examples/transformations/qvt/one2some">one2some</a> (surjective representation)</li>
-<li><a href="https://github.com/haslab/echo/tree/master/examples/pt.uminho.haslab.echo.examples/transformations/qvt/one2one">one2one</a> (bijection)</li>
+<li><a href="https://github.com/haslab/echo/tree/master/examples/pt.uminho.haslab.echo.examples/transformations/qvt/multiplicities/one2some">one2some</a> (surjective representation)</li>
+<li><a href="https://github.com/haslab/echo/tree/master/examples/pt.uminho.haslab.echo.examples/transformations/qvt/multiplicities/one2one">one2one</a> (bijection)</li>
 </ul></td>
 <td>
 <img src="https://github.com/haslab/echo/raw/master/examples/pt.uminho.haslab.echo.examples/metamodels/multiplicities/images/taxonomy.png" alt="Relation taxonomy" width="500px">
