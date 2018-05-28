@@ -23,7 +23,7 @@
 * Support for QVT-R bidirectional transformations in check and enforce (repair) mode
 * Support for Ecore metamodels, OCL constraints and XMI models
 * Support for graph-edit distance
-* Released for the presentation of the [FASE'13](../publications#implementing-qvt-r-bidirectional-model-transformations-using-alloy) paper.
+* Released for the presentation of the [FASE'13](../Publications#implementing-qvt-r-bidirectional-model-transformations-using-alloy) paper.
 
 <!--
 ## Future releases
