@@ -9,7 +9,6 @@ Getting started with Echo:
 
 Understanding *Echo*:
 * The fundaments behind the least-change repair [algorithm](wiki/fundaments);
-* Comparison of available model distance [metrics](wiki/metrics);
 * Scientific [publications](wiki/publications) that gave rise to *Echo*;
 * Version [history](wiki/history).
 
