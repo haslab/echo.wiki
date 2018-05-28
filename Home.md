@@ -8,8 +8,10 @@ Getting started with Echo:
 * Repository of classical bidirectional transformation [examples](wiki/examples).
 
 Understanding *Echo*:
+* The concrete [artefacts](Format) supported by *Echo*;
 * The fundaments behind the least-change repair [algorithm](wiki/fundaments);
 * Scientific [publications](wiki/publications) that gave rise to *Echo*;
+* Frequently asked [questions](FAQ);
 * Version [history](wiki/history).
 
 If you have any question not addressed in the wiki, don't hesitate on dropping us an [email](mailto:fatbit@di.uminho.pt).
