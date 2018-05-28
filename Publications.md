@@ -7,12 +7,12 @@ Nuno Macedo and Alcino Cunha. *Software and System Modeling* 15(3), pages 783-81
 
 * Extends previous work, providing additional details and evaluation, and describing support for model transformations specified in ATL.
 
-#### Model Repair and Transformation with Echo
+#### Model repair and transformation with Echo
 Nuno Macedo, Tiago Guimarães and Alcino Cunha. In the proceedings of the *28th IEEE/ACM International Conference on Automated Software Engineering* (ASE'13), pages 694-697. IEEE, 2013. [PDF](https://nmacedo.github.io/pubs/ASE13.pdf)
 
 * A tool demo about the implementation of the previous techniques as *Echo*, an Eclipse plugin for model repair and transformation.
 
-#### Implementing QVT-R Bidirectional Model Transformations using Alloy
+#### Implementing QVT-R bidirectional model transformations using Alloy
 Nuno Macedo and Alcino Cunha. In proceedings of the *16th International Conference on Fundamental Approaches to Software Engineering* (FASE'13), volume 7793 of LNCS, pages 297-311. Springer, 2013. [PDF](https://nmacedo.github.io/pubs/FASE13.pdf)
 
 * Paper presenting the fundaments of the least-change bidirectional transformation of QVT-R specifications that underlies *Echo*.
