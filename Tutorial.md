@@ -47,7 +47,7 @@ The list of tracked models can be managed at any time by clicking **<img src="im
 
 ## Inter-model consistency management
 
-Consistency constraints between models are specified by QVT-R transformations. Again, a new constraint can be inserted by right-clicking a QVT-R resource and selecting **Echo > <img src="images/constraint_add.gif" alt="New constraint"/> New inter-model constraint...**.
+Consistency constraints between models can be specified by QVT-R transformations. Again, a new constraint can be inserted by right-clicking a QVT-R resource and selecting **Echo > <img src="images/constraint_add.gif" alt="New constraint"/> New inter-model constraint...**.
 
 <img src="images/right_qvt.png" alt="New constraint"  height="45px"/>
 
