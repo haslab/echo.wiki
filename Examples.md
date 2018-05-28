@@ -11,8 +11,8 @@ The *object-relational mapping* is a classical example on bidirectional transfor
 
 This example relates hierarchical state machines with non-hierarchical state machines, by the expansion/collapsing of the diagrams.
 
-* [Recursive version](https://github.com/haslab/echo/tree/master/examples/pt.uminho.haslab.echo.examples/transformations/qvt/hsm2nhsm_recursion)
-* [Version with closure](https://github.com/haslab/echo/tree/master/examples/pt.uminho.haslab.echo.examples/transformations/qvt/hsm2nhsm_closure)
+* [Recursive version](https://github.com/haslab/echo/tree/master/examples/pt.uminho.haslab.echo.examples/transformations/qvt/hsm2nhsm_recursion_2mm)
+* [Version with closure](https://github.com/haslab/echo/tree/master/examples/pt.uminho.haslab.echo.examples/transformations/qvt/hsm2nhsm_closure_2mm)
 
 ## Multiplicity taxonomy
 
