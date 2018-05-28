@@ -1,6 +1,9 @@
 # Version History
 
-## Current release 
+### [v0.3.1](https://github.com/haslab/echo/releases/tag/v0.3.1) (March 2014)
+* Improved support for ATL transformations
+* Support for constraints over multiple models (multi-directional)
+
 ### [v0.3](https://github.com/haslab/echo/releases/tag/v0.3) (November 2013)
 * Eclipse Plugin Interface refurbished and stabilized.
 * Robust resource and constraint management
@@ -8,7 +11,6 @@
 * Rudimentary support for ATL specifications.
 * Released for the presentation of the [ASE'13](../publications#model-repair-and-transformation-with-echo) paper.
 
-## Past releases
 ### [v0.2](https://github.com/haslab/echo/releases/tag/v0.2) (June 2013)
 * First deployment as an Eclipse plugin
 * Support for metamodel conformity tests, model repair and model generation
@@ -23,9 +25,11 @@
 * Support for graph-edit distance
 * Released for the presentation of the [FASE'13](../publications#implementing-qvt-r-bidirectional-model-transformations-using-alloy) paper.
 
+<!--
 ## Future releases
 ### v0.?
 * Major optimization by full re-embedding *Echo* in *Kodkod*
 * Full support for ATL transformations
 * Support for constraints over multiple models (n-directional)
 * Provide support for property checking of transformations (totality, determinism, ...)
+-->
