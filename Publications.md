@@ -3,7 +3,7 @@
 *Echo* has been developed by the *High-Assurance Software Laboratory* [HASLab](haslab.di.uminho.pt) at University of Minho, under the [FATBIT](fatbit.di.uminho.pt) project, that aims at studying foundations, applications and tools for bidirectional transformation. The fundaments of *Echo* have resulted in the following publications.
 
 #### Least-change bidirectional model transformation with QVT-R and ATL
-Nuno Macedo and Alcino Cunha. *Software and System Modeling* 15(3), pages 783-810. Springer 2016. [PDF](https://nmacedo.github.io/pubs/SoSyM16.pdf)
+Nuno Macedo and Alcino Cunha. *Software and System Modeling* 15(3), pages 783-810. Springer, 2016. [PDF](https://nmacedo.github.io/pubs/SoSyM16.pdf)
 
 * Extends previous work, providing additional details and evaluation, and describing support for model transformations specified in ATL.
  
