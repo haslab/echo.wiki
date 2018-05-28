@@ -9,14 +9,14 @@
 * Robust resource and constraint management
 * Full customization of the graph viewer theme generator.
 * Rudimentary support for ATL specifications.
-* Released for the presentation of the [ASE'13](publications#model-repair-and-transformation-with-echo) paper.
+* Released for the presentation of the [ASE'13](Publications#model-repair-and-transformation-with-echo) paper.
 
 ### [v0.2](https://github.com/haslab/echo/releases/tag/v0.2) (June 2013)
 * First deployment as an Eclipse plugin
 * Support for metamodel conformity tests, model repair and model generation
 * Support for operation-based distance
 * Optimizations by the simplification of *Alloy* formulas
-* Released for the submission of the [ASE'13](publications#model-repair-and-transformation-with-echo) paper.
+* Released for the submission of the [ASE'13](Publications#model-repair-and-transformation-with-echo) paper.
 
 ### [v0.1](https://github.com/haslab/echo/releases/tag/v0.1) (March 2013)
 * First distribution as a standalone CLI application
