@@ -6,6 +6,9 @@
 Nuno Macedo and Alcino Cunha. *Software and System Modeling* 15(3), pages 783-810. Springer 2016. [PDF](https://nmacedo.github.io/pubs/SoSyM16.pdf)
 
 * Extends previous work, providing additional details and evaluation, and describing support for model transformations specified in ATL.
+ 
+#### Towards a framework for multi-directional model transformations
+Nuno Macedo, Alcino Cunha and Hugo Pacheco. In the proceedings of the *3rd International Workshop on Bidirectional Transformations* (BX'14), CEUR Workshop Proceedings 1133, pages 71-74. CEUR-WS, 2014. [PDF](https://nmacedo.github.io/pubs/BX14.pdf)
 
 #### Model repair and transformation with Echo
 Nuno Macedo, Tiago Guimarães and Alcino Cunha. In the proceedings of the *28th IEEE/ACM International Conference on Automated Software Engineering* (ASE'13), pages 694-697. IEEE, 2013. [PDF](https://nmacedo.github.io/pubs/ASE13.pdf)
