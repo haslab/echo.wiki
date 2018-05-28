@@ -18,7 +18,7 @@ The complete subset of the OCL language supported can be consulted in this [pape
 
 ## QVT Relations
 
-*Echo* supports most constructs specified by the [QVT standard](www.omg.org/spec/QVT/1.1/). QVT-R transformations relate a set of models (although currently only binary transformations are supporter). Their main components are **relations**, which relate elements from the models through **domain patterns**. For instance, consider the following relations from the [expand/collapse example](Examples#expandcollapse-state-diagrams):
+*Echo* supports most constructs specified by the [QVT standard](http://www.omg.org/spec/QVT/1.1/). QVT-R transformations relate a set of models (although currently only binary transformations are supporter). Their main components are **relations**, which relate elements from the models through **domain patterns**. For instance, consider the following relations from the [expand/collapse example](Examples#expandcollapse-state-diagrams):
 ```
 top relation S2S { 
 	n: String; 
