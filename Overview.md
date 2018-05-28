@@ -58,5 +58,6 @@ For a more comprehensive presentation of the supported languages, visit this [pa
   <dt>Batch transformation</dt>
   <dd>Given a QVT-R or ATL transformation and existing models, Echo can generate the minimal model consistent with the existing models by the specified transformation.</dd>
 </dl>
+
 For more information about how these features are implemented please consult the [fundaments](fundaments) of *Echo* or the scientific [publications](publications). To start using *Echo*, please watch this [video](https://vimeo.com/67716977) or follow this [tutorial](tutorial).
 
