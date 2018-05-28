@@ -14,6 +14,9 @@ This example relates hierarchical state machines with non-hierarchical state mac
 * [Recursive version](https://github.com/haslab/echo/tree/master/examples/pt.uminho.haslab.echo.examples/transformations/qvt/hsm2nhsm_recursion_2mm)
 * [Version with closure](https://github.com/haslab/echo/tree/master/examples/pt.uminho.haslab.echo.examples/transformations/qvt/hsm2nhsm_closure_2mm)
 
+## Feature model/configuration selection
+* [Basic multidirectional version](https://github.com/haslab/echo/tree/master/examples/pt.uminho.haslab.echo.examples/transformations/qvt/fm2cfs)
+
 ## Multiplicity taxonomy
 
 This is a series of toy transformations designed to test the expressibility of Echo, inspired by the taxonomy for binary relations from the *Data Transformation by Calculation* tutorial by J. N. Oliveira.
