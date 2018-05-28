@@ -15,7 +15,10 @@ This example relates hierarchical state machines with non-hierarchical state mac
 * [Version with closure](https://github.com/haslab/echo/tree/master/examples/pt.uminho.haslab.echo.examples/transformations/qvt/hsm2nhsm_closure_2mm)
 
 ## Feature model/configuration selection
-* [Basic multidirectional version](https://github.com/haslab/echo/tree/master/examples/pt.uminho.haslab.echo.examples/transformations/qvt/fm2cfs)
+
+This multidirectional example relates multiple configuration models with a feature model that defines valid configuration.
+
+* [Basic multidirectional version](https://github.com/haslab/echo/tree/master/examples/pt.uminho.haslab.echo.examples/transformations/qvt/fm2cfs_simple)
 
 ## Multiplicity taxonomy
 
